@@ -232,7 +232,8 @@ header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;backgrou
 .faq .a p{margin:0 0 10px}
 
 .formwrap{background:#fff;border:1px solid var(--line);box-shadow:0 20px 50px rgba(10,17,80,.18)}
-.formwrap iframe{display:block;width:100%;height:max(900px,85vh);border:0}
+.formwrap iframe{display:block;width:100%;max-width:760px;margin:0 auto;height:1815px;border:0}
+@media (max-width:760px){.formwrap iframe{height:2300px}}
 .formtools{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;margin-bottom:18px}
 /* footer */
 footer.site{background:var(--navy-deep);color:#fff;padding:64px 0 36px;border-top:6px solid var(--yellow)}
@@ -901,7 +902,7 @@ footer a:hover{text-decoration:underline}
   // Tetapan: letakkan pautan pendaftaran rasmi di sini apabila tersedia.
   var REG_URL = "";
   // Tampal pautan Google Form di sini (guna pautan 'Embed HTML' > src, berakhir dengan viewform?embedded=true).
-  var FORM_URL = "https://docs.google.com/forms/d/1PZeMVoVpu33-d34zJzgXC8hwiLXftxEWwLYmMsysw80/edit";
+  var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSd8-WLN6GJUxSD6EDO1ca3ELkQdCJ7GK2KZKADES0ke9RzXSg/viewform?embedded=true";
   var EVENT = new Date("2027-06-26T06:00:00+08:00");
   var REG_OPEN = new Date("2027-01-01T00:00:00+08:00");
   var REG_CLOSE = new Date("2027-05-31T23:59:59+08:00");
